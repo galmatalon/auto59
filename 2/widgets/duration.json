@@ -1,0 +1,1 @@
+[{"uid":"8cb9a7d1ed1581df","name":"test_01_add_simple_task[chromium]","time":{"start":1777390718887,"stop":1777390721374,"duration":2487},"status":"passed","severity":"normal"},{"uid":"b9fa599ee217b028","name":"test_02_add_simple_task[chromium]","time":{"start":1777390721376,"stop":1777390723820,"duration":2444},"status":"failed","severity":"normal"}]
